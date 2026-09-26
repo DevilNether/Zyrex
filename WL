@@ -6,4 +6,5 @@ return {
     ["Cr9xeds"] = true,
     ["YNU_PQD"] = true,
     ["Phys1cS0n"] = true,
+    ["Lupaypayinkitaaa"] = true,
 }
