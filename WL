@@ -7,4 +7,5 @@ return {
     ["YNU_PQD"] = true,
     ["Phys1cS0n"] = true,
     ["Lupaypayinkitaaa"] = true,
+    ["druipvakqn"] = true,
 }
